@@ -6,8 +6,12 @@
   - `logs` - `.gitignore`d server logs
 
 `client`
-  - `actions`
-  - `components`
-  - `containers` 
-  - `reducers` 
-  - `tests`
+  - `actions` - Redux actions
+  - `assets` - Asset files such as css and images
+  - `components` - React components
+  - `containers` - React/Redux containers
+  - `reducers` - Redux reducers
+  - `tests` - Client side testing
+  - `store` - Redux store
+  - 'index.html' - HTML file to be served
+  - 'index.js' - Entry point to App
