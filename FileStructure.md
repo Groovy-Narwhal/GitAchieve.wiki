@@ -15,3 +15,7 @@
   - `store` - Redux store
   - 'index.html' - HTML file to be served
   - 'index.js' - Entry point to App
+
+`test`
+  - `client` - Front-end tests
+  - `server` - Back-end tests
